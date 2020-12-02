@@ -20,7 +20,7 @@
 | column name  | data type | details                   |
 |--------------|-----------|---------------------------|
 | `id`         | integer   | not null, primary key     |
-| `owner_id`   | string    | not null, foreign key     |
+| `owner_id`   | integer   | not null, foreign key     |
 | `title`      | string    | not null, indexed, unique |
 | `genre`      | string    | not null                  |
 | `created_at` | datetime  | not null                  |
