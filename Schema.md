@@ -11,7 +11,7 @@
 | `session_token`   | string    | not null, indexed, unique |
 | `link`            | string    |                           |
 | `location`        | string    |                           |
-| `catelog`         | array     |                           |
+| `catalog`         | array     |                           |
 | `collection`      | array     |                           |
 | `wishlist`        | array     |                           |
 | `followers`       | array     |                           |
