@@ -2,7 +2,6 @@ Welcome to the CampSound wiki!
 
 # CampSound Design Documents
 
-***
 
 [CampSound Live](#)
 
