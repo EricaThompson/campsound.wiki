@@ -12,6 +12,7 @@
 | `image`           | string    |                           |
 | `link`            | string    |                           |
 | `location`        | string    |                           |
+| `catelog`         | array     |                           |
 | `collection`      | array     |                           |
 | `wishlist`        | array     |                           |
 | `followers`       | array     |                           |
@@ -37,4 +38,15 @@
 | `updated_at` | datetime  | not null                  |
 * `owner_id` references `users`
 * index on `owner_id`
- 
+
+## `stories`
+
+| column name  | data type | details                   |
+|--------------|-----------|---------------------------|
+| `id`         | integer   | not null, primary key     |
+| `author_id`  | integer   | not null, foreign key     |
+| `title`      | string    | not null                  |
+| `body`       | string    | not null                  |
+| `type`       | string    | not null                  |
+* `author_id` references `users`
+* index on `author_id`
