@@ -8,5 +8,5 @@ Welcome to the CampSound wiki!
 * [MVP List](https://github.com/EricaThompson/CampSound/wiki/MVP-List)
 * Schema
 * Sample State
-* Frontend Routes and Components
+* Frontend Routes & Components
 * Backend Routes
