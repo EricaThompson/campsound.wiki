@@ -4,31 +4,31 @@ CampSound, a Bandcamp clone, is a music distribution service connecting music cr
 
 ### 1. Hosting on Heroku.
 
-### 2. Account creation, login, and guest/demo login
+### 2. Account creation, login, and guest/demo login (2 days)
 
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (uploading & downloading songs)
 
-### 3. Artist page.
+### 3. Artist page (2 days)
 
 * Artists have a private dashboard of their own catalog
 * Artists have a public page of their albums and singles
 
-### 4. Upload/download songs
+### 4. Upload/download songs (2 days)
 
 * Artists can upload songs
 * All users can download songs
 
-### 5. Song player
+### 5. Song player (2 days)
 
 * Users can play songs
 
-### 6. Search.
+### 6. Search (2 days)
 
 * Users can search for artists
 
-### 7. Production README. (.5 days)
+### 7. Production README (1/2 day)
 
 ### Bonus: Purchase songs
 
