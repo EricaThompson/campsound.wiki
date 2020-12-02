@@ -9,7 +9,6 @@
 | `email`           | string    | not null, indexed, unique |
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
-| `image`           | string    |                           |
 | `link`            | string    |                           |
 | `location`        | string    |                           |
 | `catelog`         | array     |                           |
@@ -32,7 +31,6 @@
 | `owner_id`   | integer   | not null, foreign key     |
 | `title`      | string    | not null, indexed, unique |
 | `genre`      | string    | not null                  |
-| `artwork`    | string    |                           |
 | `price`      | integer   |                           |
 | `created_at` | datetime  | not null                  |
 | `updated_at` | datetime  | not null                  |
