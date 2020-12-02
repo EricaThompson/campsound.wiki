@@ -23,6 +23,7 @@
 | `owner_id`   | integer   | not null, foreign key     |
 | `title`      | string    | not null, indexed, unique |
 | `genre`      | string    | not null                  |
+| `artwork`    | string    |                           |
 | `created_at` | datetime  | not null                  |
 | `updated_at` | datetime  | not null                  |
 * `owner_id` references `users`
