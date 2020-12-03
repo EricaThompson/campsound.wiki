@@ -1,7 +1,46 @@
-![Under Construction..](https://i.ibb.co/h9vkXMJ/pexels-anamul-rezwan-1216544.jpg)
-
-
-
-
-
-[Photo by Anamul Rezwan from Pexels](https://www.pexels.com/photo/person-holding-grinder-1216544/)
+* `/`
+    * `Homepage`
+        * `HeaderComponent`
+           * `SearchComponent`
+        * `StoriesComponent`
+           * `StoriesItems`
+        * `SalesComponent`
+           * `SalesItems`
+        * `ReviewsComponent`
+           * `ReviewsItems`
+        * `MailingListComponent`
+        * `NewMusicComponent`
+           * `MusicDetailItems`
+        * `MobileAppAdComponent`
+        * `DiscoverComponent`
+           * `MusicItems` / `PlayerComponent`
+        * `FanComponent`
+           * `FanComponent`
+                * `FanIndexItem`
+                * `UserReviewItems`
+        * `LearnMoreComponent`
+        * `FooterComponent` 
+* `/signup`
+    * `Splash`
+        * `SessionForm`
+* `/login`
+    * `SessionForm`
+* `/:userId`
+    * `ProfileComponent`
+    * `CollectionComponent`
+        * `MusicItems`
+    * `FollowingComponent`
+        * `GenresComponent`
+            * `GenreItems`
+        * `FansToFollowComponent`
+            * `FanIndexItem`
+                * `FanIndexItemsImages`
+* `/:userId/feed`
+    * `MusicIndex`
+        * `MusicIndexItem`
+    * `FansToFollowComponent`
+        * `FanIndexItem`
+    * `NewMusicComponent`
+        * `MusicDetailItems`
+* `artist/:userId`
+     * `CatalogComponent` / `CommunityComponent`
