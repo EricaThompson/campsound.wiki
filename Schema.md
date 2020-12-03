@@ -44,7 +44,8 @@
 | `id`         | integer   | not null, primary key     |
 | `author_id`  | integer   | not null, foreign key     |
 | `title`      | string    | not null                  |
-| `body`       | string    | not null                  |
-| `type`       | string    | not null                  |
+| `body`       | text      | not null                  |
+| `category`   | string    | not null                  |
+| `tags`       | array     |                           |
 * `author_id` references `users`
 * index on `author_id`
