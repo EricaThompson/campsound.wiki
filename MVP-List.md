@@ -33,12 +33,11 @@ CampSound, a Bandcamp clone, is a music distribution service connecting music cr
 
 ### 7. Production README (12/17/20, 1/2 day)
 
-### Bonus: Purchase songs
-
 ### Bonus: Follows
 * All users can follow artists
 * Artists can follow fans
 
+### Bonus: Purchase songs
 * Select songs will only be downloadable by purchase
 * Users can set price on artist-specified releases
 
