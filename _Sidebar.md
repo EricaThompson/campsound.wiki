@@ -1,1 +1,1 @@
-![night sky](https://iili.io/KK3Qcb.md.png)
+![night sky](https://iili.io/KK3Qcb.th.png" alt="KK3Qcb.th.png)
