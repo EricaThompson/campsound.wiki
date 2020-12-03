@@ -3,7 +3,7 @@
 
 ## API Endpoints
 ### `users`
-* `GET /api/users` - returns the user information of displayed music release and for the User Search feature
+* `GET /api/users` - returns associated user information of displayed item and for the User Search feature
 * `POST /api/users` - sign up
 
 ### `session`
@@ -28,3 +28,14 @@
 ### `purchases`
 * `POST /api/music/:music_id/purchase` - add release to collection
 * `DELETE /api/music/:music_id/purchase` - remove release from collection
+
+### `stories`
+* `GET /api/stories` - returns relevant story (filtered by data/params)
+* `GET /api/stories/:id` - returns a story
+* `POST /api/stories` - adds a story
+* `PATCH /api/stories/:id` - edit a story
+* `DELETE /api/stories/:id` - remove a story
+
+
+
+
