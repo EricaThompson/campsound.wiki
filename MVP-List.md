@@ -22,17 +22,22 @@ CampSound, a Bandcamp clone, is a music distribution service connecting music cr
 
 ### 5. Song player (2 days)
 
-* Users can play songs
+* Users can play songs/albums
+* Users can add songs/albums
 
 ### 6. Search (2 days)
 
 * Users can search for artists
+* Users can search for music
+* Users can search for fans
 
 ### 7. Production README (1/2 day)
 
 ### Bonus: Purchase songs
 
 * Select songs will only be downloadable by purchase
+* Users can set price on artist-specified releases
 
 ### Bonus: Follows
-* All users can follow artists.
+* All users can follow artists
+* Artists can follow fans
