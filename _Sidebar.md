@@ -1,1 +1,0 @@
-![night sky](https://iili.io/KK3Qcb.th.png)
