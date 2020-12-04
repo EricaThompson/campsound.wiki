@@ -12,7 +12,8 @@
                 collection: [],
                 wishlist: [],
                 followers: [],
-                following: []
+                following: [],
+                imageId: null
             },
             19: {
                 id: 19,
@@ -24,7 +25,8 @@
                 collection: [],
                 wishlist: [],
                 followers: [],
-                following: []
+                following: [],
+                imageId: 'http://img.com/image19.jpg'
             }
         },
         items: {
@@ -37,7 +39,8 @@
                 type: 'album',
                 released: false,
                 about: 'this is a great item',
-                collection: "blue and purple"
+                collection: "blue and purple",
+                imageId: 'http://img.com/image6.jpg'
             },
             7: {
                 id: 7,
@@ -48,29 +51,32 @@
                 type: 'album',
                 released: true,
                 about: 'this is a great item',
-                collection: "blue and green"
+                collection: "blue and green",
+                imageId: 'http://img.com/image7.jpg'
             },
             8: {
                 id: 8,
                 ownerId: 19,
                 title: 'in the forest',
                 genre: 'alternative',
-                price: 7,
+                price: '7',
                 type: 'single',
                 released: true,
                 about: 'this is a great item',
-                collection: null
+                collection: null,
+                imageId: 'http://img.com/image8.jpg'
             },
             9: {
                 id: 9,
                 ownerId: 5,
                 title: 'beanie',
                 genre: null,
-                price: 13,
+                price: '13',
                 type: 'merch',
                 released: 'true',
                 about: 'this is a great item',
-                collection: "blue and green"
+                collection: "blue and green",
+                imageId: 'http://img.com/image9.jpg'
             },
         },
         stories: {
@@ -78,14 +84,16 @@
                 id: 0,
                 authorId: 5,
                 title: 'In Search of Feeling',
-                body: 'What can we know when..'
+                body: 'What can we know when..',
+                imageId: 'http://img.com/image0.jpg'
                 
             }
             1: {
                 id: 1,
                 authorId: 19,
                 title: 'Blending Music Like Color',
-                body: 'Like paint and sound..'
+                body: 'Like paint and sound..',
+                imageId: 'http://img.com/image1.jpg'
             }
         }
     },
