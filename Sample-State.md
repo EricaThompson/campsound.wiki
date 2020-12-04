@@ -27,21 +27,51 @@
                 following: []
             }
         },
-        music: {
+        items: {
             6: {
                 id: 6,
                 ownerId: 5,
                 title: 'indigo blues',
-                genre: 'jazz',
-                price: 'free'
+                genre: 'alternative',
+                price: 'free',
+                type: 'album',
+                released: false,
+                about: 'this is a great item',
+                collection: "blue and purple"
             },
             7: {
                 id: 7,
                 ownerId: 19,
                 title: 'turquoise sunset',
                 genre: 'experimental',
-                price: 'any'
-            }
+                price: 'any',
+                type: 'album',
+                released: true,
+                about: 'this is a great item',
+                collection: "blue and green"
+            },
+            8: {
+                id: 8,
+                ownerId: 19,
+                title: 'in the forest',
+                genre: 'alternative',
+                price: 7,
+                type: 'single',
+                released: true,
+                about: 'this is a great item',
+                collection: null
+            },
+            9: {
+                id: 9,
+                ownerId: 5,
+                title: 'beanie',
+                genre: null,
+                price: 13,
+                type: 'merch',
+                released: 'true',
+                about: 'this is a great item',
+                collection: "blue and green"
+            },
         },
         stories: {
             0: {
