@@ -19,7 +19,7 @@
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 
-## `releases`
+## `items`
 
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
@@ -27,7 +27,11 @@
 | `owner_id`   | integer   | not null, indexed, foreign key |
 | `title`      | string    | not null, indexed, unique      |
 | `genre`      | string    | not null                       |
-| `price`      | integer   |                                |
+| `price`      | string    | not null                       |
+| `type`       | string    | not null                       |
+| `released`   | boolean   | not null                       |
+| `about`      | text      | not null                       |
+| `collection` | string    |                                |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
 * `owner_id` references `users`
