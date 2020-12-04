@@ -19,17 +19,17 @@
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 
-## `music`
+## `releases`
 
-| column name  | data type | details                   |
-|--------------|-----------|---------------------------|
-| `id`         | integer   | not null, primary key     |
-| `owner_id`   | integer   | not null, foreign key     |
-| `title`      | string    | not null, indexed, unique |
-| `genre`      | string    | not null                  |
-| `price`      | integer   |                           |
-| `created_at` | datetime  | not null                  |
-| `updated_at` | datetime  | not null                  |
+| column name  | data type | details                        |
+|--------------|-----------|--------------------------------|
+| `id`         | integer   | not null, primary key          |
+| `owner_id`   | integer   | not null, indexed, foreign key |
+| `title`      | string    | not null, indexed, unique      |
+| `genre`      | string    | not null                       |
+| `price`      | integer   |                                |
+| `created_at` | datetime  | not null                       |
+| `updated_at` | datetime  | not null                       |
 * `owner_id` references `users`
 * index on `owner_id`
 
