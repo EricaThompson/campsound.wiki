@@ -11,11 +11,6 @@
 | `session_token`   | string    | not null, indexed, unique |
 | `link`            | string    |                           |
 | `location`        | string    |                           |
-| `catalog`         | array     |                           |
-| `collection`      | array     |                           |
-| `wishlist`        | array     |                           |
-| `followers`       | array     |                           |
-| `following`       | array     |                           |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
