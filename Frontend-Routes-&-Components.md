@@ -2,22 +2,10 @@
     * `Homepage`
         * `HeaderComponent`
            * `SearchComponent`
-        * `StoriesComponent`
-           * `StoriesItems`
-        * `SalesComponent`
-           * `SalesItems`
-        * `ReviewsComponent`
-           * `ReviewsItems`
-        * `MailingListComponent`
         * `NewMusicComponent`
            * `MusicDetailItems`
-        * `MobileAppAdComponent`
         * `DiscoverComponent`
            * `MusicItems` / `PlayerComponent`
-        * `FanComponent`
-           * `FanComponent`
-                * `FanIndexItem`
-                * `UserReviewItems`
         * `LearnMoreComponent`
         * `FooterComponent` 
 * `/signup`
@@ -27,20 +15,10 @@
     * `SessionForm`
 * `/:userId`
     * `ProfileComponent`
-    * `CollectionComponent`
-        * `MusicItems`
-    * `FollowingComponent`
-        * `GenresComponent`
-            * `GenreItems`
-        * `FansToFollowComponent`
-            * `FanIndexItem`
-                * `FanIndexItemsImages`
 * `/:userId/feed`
     * `MusicIndex`
         * `MusicIndexItem`
-    * `FansToFollowComponent`
-        * `FanIndexItem`
     * `NewMusicComponent`
         * `MusicDetailItems`
 * `artist/:userId`
-     * `CatalogComponent` / `CommunityComponent`
+     * `CatalogComponent`
