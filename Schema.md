@@ -31,7 +31,7 @@
 | `type`       | string    | not null                       |
 | `released`   | boolean   | not null                       |
 | `about`      | text      | not null                       |
-| `collection` | string    |                                |
+| `collection` | integer   |                                |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
 * `owner_id` references `users`
