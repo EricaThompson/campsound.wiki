@@ -22,3 +22,5 @@
         * `MusicDetailItems`
 * `artist/:userId`
      * `CatalogComponent`
+* `artist/:userId/new`
+     * `FormComponent`
