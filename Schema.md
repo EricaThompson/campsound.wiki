@@ -11,7 +11,6 @@
 | `session_token`   | string    | not null, indexed, unique |
 | `type`            | string    | not null                  |
 | `link`            | string    |                           |
-| `image_id`        | string    |                           |
 | `location`        | string    |                           |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
@@ -33,7 +32,6 @@
 | `released`   | boolean   | not null                       |
 | `about`      | text      | not null                       |
 | `collection` | string    |                                |
-| `image_id`   | string    |                                |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
 * `owner_id` references `users`
@@ -49,6 +47,5 @@
 | `body`       | text      | not null                  |
 | `category`   | string    | not null                  |
 | `tags`       | array     |                           |
-| `image_id`   | string    |                           |
 * `author_id` references `users`
 * index on `author_id`
