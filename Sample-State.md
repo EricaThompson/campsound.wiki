@@ -29,7 +29,7 @@
                 imageURL: 'http://img.com/image19.jpg'
             }
         },
-        items: {
+        music: {
             6: {
                 id: 6,
                 ownerId: 5,
