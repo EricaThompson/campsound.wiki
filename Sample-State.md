@@ -39,7 +39,7 @@
                 type: 'album',
                 released: false,
                 about: 'this is a great item',
-                collection: "blue and purple",
+                collection_id: 1,
                 imageURL: 'http://img.com/image6.jpg'
             },
             7: {
@@ -51,7 +51,7 @@
                 type: 'album',
                 released: true,
                 about: 'this is a great item',
-                collection: "blue and green",
+                collection_id: 2,
                 imageURL: 'http://img.com/image7.jpg'
             },
             8: {
@@ -63,21 +63,9 @@
                 type: 'single',
                 released: true,
                 about: 'this is a great item',
-                collection: null,
+                collection_id: null,
                 imageURL: 'http://img.com/image8.jpg'
-            },
-            9: {
-                id: 9,
-                ownerId: 5,
-                title: 'beanie',
-                genre: null,
-                price: '13',
-                type: 'merch',
-                released: 'true',
-                about: 'this is a great item',
-                collection: "blue and green",
-                imageURL: 'http://img.com/image9.jpg'
-            },
+            }
         },
         stories: {
             0: {
