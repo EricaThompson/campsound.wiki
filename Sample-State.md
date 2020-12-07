@@ -8,25 +8,25 @@
                 email: 'indigo@me.com',
                 location: 'New York',
                 link: 'indigo.com',
-                catelog: [],
+                catalog: [],
                 collection: [],
                 wishlist: [],
                 followers: [],
                 following: [],
-                imageId: null
+                imageURL: null
             },
             19: {
                 id: 19,
                 username: 'turquoise',
                 email: 'turquoise@me.com',
-                location: 'San Fransisco',
+                location: 'San Francisco',
                 link: 'turquoise.com',
-                catelog: [],
+                catalog: [],
                 collection: [],
                 wishlist: [],
                 followers: [],
                 following: [],
-                imageId: 'http://img.com/image19.jpg'
+                imageURL: 'http://img.com/image19.jpg'
             }
         },
         items: {
@@ -40,7 +40,7 @@
                 released: false,
                 about: 'this is a great item',
                 collection: "blue and purple",
-                imageId: 'http://img.com/image6.jpg'
+                imageURL: 'http://img.com/image6.jpg'
             },
             7: {
                 id: 7,
@@ -52,7 +52,7 @@
                 released: true,
                 about: 'this is a great item',
                 collection: "blue and green",
-                imageId: 'http://img.com/image7.jpg'
+                imageURL: 'http://img.com/image7.jpg'
             },
             8: {
                 id: 8,
@@ -64,7 +64,7 @@
                 released: true,
                 about: 'this is a great item',
                 collection: null,
-                imageId: 'http://img.com/image8.jpg'
+                imageURL: 'http://img.com/image8.jpg'
             },
             9: {
                 id: 9,
@@ -76,7 +76,7 @@
                 released: 'true',
                 about: 'this is a great item',
                 collection: "blue and green",
-                imageId: 'http://img.com/image9.jpg'
+                imageURL: 'http://img.com/image9.jpg'
             },
         },
         stories: {
@@ -85,7 +85,7 @@
                 authorId: 5,
                 title: 'In Search of Feeling',
                 body: 'What can we know when..',
-                imageId: 'http://img.com/image0.jpg'
+                imageURL: 'http://img.com/image0.jpg'
                 
             }
             1: {
@@ -93,7 +93,7 @@
                 authorId: 19,
                 title: 'Blending Music Like Color',
                 body: 'Like paint and sound..',
-                imageId: 'http://img.com/image1.jpg'
+                imageURL: 'http://img.com/image1.jpg'
             }
         }
     },
