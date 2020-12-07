@@ -40,7 +40,8 @@
                 released: false,
                 about: 'this is a great item',
                 collection_id: 1,
-                imageURL: 'http://img.com/image6.jpg'
+                imageURL: 'http://img.com/image6.jpg',
+                musicURL: 'http://mus.com/music6.mp3'
             },
             7: {
                 id: 7,
@@ -52,7 +53,8 @@
                 released: true,
                 about: 'this is a great item',
                 collection_id: 2,
-                imageURL: 'http://img.com/image7.jpg'
+                imageURL: 'http://img.com/image7.jpg',
+                musicURL: 'http://mus.com/music6.mp3'
             },
             8: {
                 id: 8,
@@ -64,7 +66,8 @@
                 released: true,
                 about: 'this is a great item',
                 collection_id: null,
-                imageURL: 'http://img.com/image8.jpg'
+                imageURL: 'http://img.com/image8.jpg',
+                musicURL: 'http://mus.com/music6.mp3'
             }
         },
         stories: {
