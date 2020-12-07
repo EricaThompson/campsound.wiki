@@ -11,9 +11,9 @@
 * `POST /api/session` - log in
 * `DELETE /api/session` - log out
 
-### `items`
-* `GET /api/items` - return relevant items (filtered by data/params)
-* `GET /api/itesms/:id` - return an item
-* `POST /api/items` - add an item
-* `PATCH /api/items/:id` - edit an item
-* `DELETE /api/items/:id` - remove an item
+### `music`
+* `GET /api/items` - return relevant music items (filtered by data/params)
+* `GET /api/items/:id` - return a music item
+* `POST /api/items` - add a music item
+* `PATCH /api/items/:id` - edit a music item
+* `DELETE /api/items/:id` - remove a music item
