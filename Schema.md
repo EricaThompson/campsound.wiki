@@ -12,7 +12,6 @@
 | `type`            | string    | not null                  |
 | `link`            | string    |                           |
 | `location`        | string    |                           |
-| `imageURL`        | string    |                           |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
@@ -32,7 +31,6 @@
 | `released`      | boolean   | not null                       |
 | `about`         | text      | not null                       |
 | `collection_id` | integer   |                                |
-| `imageURL`      | string    |                                |
 | `created_at`    | datetime  | not null                       |
 | `updated_at`    | datetime  | not null                       |
 * `owner_id` references `users`
@@ -46,7 +44,6 @@
 | `author_id`  | integer   | not null, foreign key     |
 | `title`      | string    | not null                  |
 | `body`       | text      | not null                  |
-| `imageURL`   | string    |                           |
 | `category`   | string    | not null                  |
 | `tags`       | array     |                           |
 * `author_id` references `users`
