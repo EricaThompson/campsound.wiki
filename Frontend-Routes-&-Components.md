@@ -21,6 +21,9 @@
     * `NewMusicComponent`
         * `MusicDetailItems`
 * `artist/:userId`
-     * `CatalogComponent`
+    * `CatalogComponent`
 * `artist/:userId/new`
-     * `FormComponent`
+    * `FormComponent`
+* `artist:/:userId/:musicId`
+    * `MusicShowComponent`
+
