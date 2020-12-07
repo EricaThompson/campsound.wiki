@@ -1,13 +1,13 @@
 * `/`
+    * `HeaderComponent`
+       * `SearchComponent`
     * `Homepage`
-        * `HeaderComponent`
-           * `SearchComponent`
         * `NewMusicComponent`
            * `MusicDetailItems`
         * `DiscoverComponent`
            * `MusicItems` / `PlayerComponent`
         * `LearnMoreComponent`
-        * `FooterComponent` 
+    * `FooterComponent` 
 * `/signup`
     * `Splash`
         * `SessionForm`
