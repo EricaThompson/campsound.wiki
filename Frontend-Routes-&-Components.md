@@ -1,6 +1,7 @@
 * `/`
     * `HeaderComponent`
-       * `SearchComponent`
+       * `NavBarComponent`
+           * `SearchComponent`
     * `Homepage`
         * `NewMusicComponent`
            * `MusicDetailItems`
