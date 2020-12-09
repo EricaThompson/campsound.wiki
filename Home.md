@@ -3,7 +3,7 @@ Welcome to the CampSound wiki! 🏕
 # CampSound Design Documents
 
 
-[CampSound Live](#)
+[CampSound Live](https://campsound.herokuapp.com/#/)
 
 * [MVP List](https://github.com/EricaThompson/CampSound/wiki/MVP-List)
 * [Schema](https://github.com/EricaThompson/CampSound/wiki/Schema)
