@@ -17,7 +17,7 @@
 * index on `username, unique: true`
 * index on `session_token, unique: true`
 
-## `music`
+## `items`
 
 | column name     | data type | details                        |
 |-----------------|-----------|--------------------------------|
