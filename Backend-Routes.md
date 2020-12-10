@@ -11,7 +11,7 @@
 * `POST /api/session` - log in
 * `DELETE /api/session` - log out
 
-### `music`
+### `items`
 * `GET /api/items` - return relevant music items (filtered by data/params)
 * `GET /api/items/:id` - return a music item
 * `POST /api/items` - add a music item
