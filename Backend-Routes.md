@@ -14,6 +14,6 @@
 ### `items`
 * `GET /api/items` - return relevant music items (filtered by data/params)
 * `GET /api/items/:id` - return a music item
-* `POST /api/items` - add a music item
-* `PATCH /api/items/:id` - edit a music item
+* `POST /api/items/new` - add a music item
+* `PATCH /api/items/:id/edit` - edit a music item
 * `DELETE /api/items/:id` - remove a music item
