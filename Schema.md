@@ -10,6 +10,7 @@
 | `session_token`   | string    | not null, indexed, unique |
 | `type`            | string    | not null                  |
 | `link`            | string    |                           |
+| `bio`             | text      |                           |
 | `location`        | string    |                           |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
