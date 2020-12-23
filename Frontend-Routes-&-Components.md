@@ -3,10 +3,6 @@
        * `NavBarComponent`
            * `SearchComponent`
     * `Homepage`
-        * `NewMusicComponent`
-           * `MusicDetailItems`
-        * `DiscoverComponent`
-           * `MusicItems` / `PlayerComponent`
         * `LearnMoreComponent`
     * `FooterComponent` 
 * `/signup`
@@ -15,16 +11,7 @@
 * `/login`
     * `SessionForm`
 * `/:userId`
-    * `ProfileComponent`
-* `/:userId/feed`
     * `MusicIndex`
-        * `MusicIndexItem`
-    * `NewMusicComponent`
-        * `MusicDetailItems`
-* `artist/:userId`
-    * `CatalogComponent`
-* `artist/:userId/new`
+* `:userId/new`
     * `FormComponent`
-* `artist:/:userId/:musicId`
-    * `MusicShowComponent`
 
